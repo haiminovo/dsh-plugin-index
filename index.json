@@ -24,26 +24,6 @@
       "name": "dsh-mobile-plugin",
       "versions": [
         {
-          "version": "0.5.122",
-          "publishTimestamp": 1795683313,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-0"
-          }
-        },
-        {
-          "version": "0.5.123",
-          "publishTimestamp": 1795690556,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-0"
-          }
-        },
-        {
           "version": "0.5.124",
           "publishTimestamp": 1795703307,
           "source": {
@@ -422,6 +402,26 @@
           "engines": {
             "dsh": ">=0.2.0-0"
           }
+        },
+        {
+          "version": "0.5.162",
+          "publishTimestamp": 1796423318,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
+        },
+        {
+          "version": "0.5.163",
+          "publishTimestamp": 1796444184,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
         }
       ],
       "description": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x, peers resolved by the host)",
@@ -430,7 +430,7 @@
       },
       "homepage": "https://github.com/WNLUO/dsh-mobile-plugin#readme",
       "dist-tags": {
-        "latest": "0.5.161"
+        "latest": "0.5.163"
       },
       "metadata": {
         "keywords": [
@@ -4597,6 +4597,13 @@
           "source": {
             "type": "npm"
           }
+        },
+        {
+          "version": "0.2.17",
+          "publishTimestamp": 1796445055,
+          "source": {
+            "type": "npm"
+          }
         }
       ],
       "description": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
@@ -4606,7 +4613,7 @@
       },
       "homepage": "https://github.com/helloHub1212/dsh-windows-mcp#readme",
       "dist-tags": {
-        "latest": "0.2.16"
+        "latest": "0.2.17"
       },
       "metadata": {
         "keywords": [
@@ -7959,126 +7966,6 @@
       "name": "dsh-session-superagent",
       "versions": [
         {
-          "version": "2.0.57",
-          "publishTimestamp": 1796295106,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.58",
-          "publishTimestamp": 1796304494,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.59",
-          "publishTimestamp": 1796312109,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.61",
-          "publishTimestamp": 1796328407,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.63",
-          "publishTimestamp": 1796335136,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.64",
-          "publishTimestamp": 1796337934,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.65",
-          "publishTimestamp": 1796338964,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.66",
-          "publishTimestamp": 1796341201,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.67",
-          "publishTimestamp": 1796342203,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.68",
-          "publishTimestamp": 1796343708,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.69",
-          "publishTimestamp": 1796345286,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.70",
-          "publishTimestamp": 1796347919,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
           "version": "2.0.71",
           "publishTimestamp": 1796349356,
           "source": {
@@ -8357,6 +8244,126 @@
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           }
+        },
+        {
+          "version": "2.0.100",
+          "publishTimestamp": 1796416452,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.101",
+          "publishTimestamp": 1796421014,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.102",
+          "publishTimestamp": 1796422878,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.103",
+          "publishTimestamp": 1796424084,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.104",
+          "publishTimestamp": 1796425251,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.105",
+          "publishTimestamp": 1796427385,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.106",
+          "publishTimestamp": 1796429396,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.107",
+          "publishTimestamp": 1796430938,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.108",
+          "publishTimestamp": 1796432254,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.109",
+          "publishTimestamp": 1796433712,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.110",
+          "publishTimestamp": 1796435407,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.111",
+          "publishTimestamp": 1796436792,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
         }
       ],
       "description": "Session-level superagent for DeepSeek Harness: watch a GitHub repository and wake a session when something needs doing. Credentials never reach the model.",
@@ -8366,7 +8373,7 @@
       },
       "homepage": "https://github.com/MYCF711/dsh-session-superagent#readme",
       "dist-tags": {
-        "latest": "2.0.99"
+        "latest": "2.0.111"
       },
       "metadata": {
         "keywords": [
@@ -13933,26 +13940,6 @@
       "name": "@kenz1117/dsh-ui-usage-billing",
       "versions": [
         {
-          "version": "1.8.0",
-          "publishTimestamp": 1793177054,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.1.2-alpha.1"
-          }
-        },
-        {
-          "version": "1.8.1-alpha.1",
-          "publishTimestamp": 1793185918,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.1.2-alpha.1"
-          }
-        },
-        {
           "version": "1.8.1-alpha.2",
           "publishTimestamp": 1793263490,
           "source": {
@@ -14331,6 +14318,26 @@
           "engines": {
             "dsh": ">=0.1.2-alpha.1"
           }
+        },
+        {
+          "version": "1.8.3-alpha.22",
+          "publishTimestamp": 1796439448,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-alpha.1"
+          }
+        },
+        {
+          "version": "1.8.15",
+          "publishTimestamp": 1796439888,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-alpha.1"
+          }
         }
       ],
       "description": "Usage billing dashboard for DeepSeek Harness: sidebar cost metrics plus a full dashboard modal, priced from a current multi-provider catalog with real usage aggregated from session logs.",
@@ -14339,8 +14346,8 @@
       },
       "homepage": "https://github.com/kenz1117/dsh-ui-usage-billing#readme",
       "dist-tags": {
-        "latest": "1.8.14",
-        "alpha": "1.8.3-alpha.21"
+        "latest": "1.8.15",
+        "alpha": "1.8.3-alpha.22"
       },
       "metadata": {
         "keywords": [
