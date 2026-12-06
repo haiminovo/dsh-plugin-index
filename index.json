@@ -5728,26 +5728,6 @@
       "name": "dsh-session-superagent",
       "versions": [
         {
-          "version": "2.0.75",
-          "publishTimestamp": 1796354388,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.76",
-          "publishTimestamp": 1796359681,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
           "version": "2.0.77",
           "publishTimestamp": 1796360801,
           "source": {
@@ -6126,6 +6106,26 @@
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           }
+        },
+        {
+          "version": "2.0.116",
+          "publishTimestamp": 1796518535,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.117",
+          "publishTimestamp": 1796527644,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
         }
       ],
       "description": "Session-level superagent for DeepSeek Harness: watch a GitHub repository and wake a session when something needs doing. Credentials never reach the model.",
@@ -6135,7 +6135,7 @@
       },
       "homepage": "https://github.com/MYCF711/dsh-session-superagent#readme",
       "dist-tags": {
-        "latest": "2.0.115"
+        "latest": "2.0.117"
       },
       "metadata": {
         "keywords": [
@@ -9914,16 +9914,6 @@
       "name": "dsh-unlag",
       "versions": [
         {
-          "version": "1.10.0",
-          "publishTimestamp": 1793026393,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-rc.1"
-          }
-        },
-        {
           "version": "1.10.1",
           "publishTimestamp": 1793027057,
           "source": {
@@ -10312,6 +10302,16 @@
           "engines": {
             "dsh": ">=0.2.0-rc.1"
           }
+        },
+        {
+          "version": "1.17.16",
+          "publishTimestamp": 1796525631,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1"
+          }
         }
       ],
       "description": "DSH 桌面端自己的刷新按钮：改插件不用重启、开久了卡了也点一下，正在进行的会话不受影响。",
@@ -10321,7 +10321,7 @@
       },
       "homepage": "https://github.com/regrevia/dsh-unlag#readme",
       "dist-tags": {
-        "latest": "1.17.15"
+        "latest": "1.17.16"
       },
       "metadata": {
         "keywords": [
