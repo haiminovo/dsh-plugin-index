@@ -24,26 +24,6 @@
       "name": "dsh-mobile-plugin",
       "versions": [
         {
-          "version": "0.5.138",
-          "publishTimestamp": 1795874635,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-0"
-          }
-        },
-        {
-          "version": "0.5.139",
-          "publishTimestamp": 1795893228,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-0"
-          }
-        },
-        {
           "version": "0.5.140",
           "publishTimestamp": 1795917593,
           "source": {
@@ -422,6 +402,26 @@
           "engines": {
             "dsh": ">=0.2.0-0"
           }
+        },
+        {
+          "version": "0.5.179",
+          "publishTimestamp": 1796927028,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
+        },
+        {
+          "version": "0.5.180",
+          "publishTimestamp": 1796934351,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
         }
       ],
       "description": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x, peers resolved by the host)",
@@ -430,7 +430,7 @@
       },
       "homepage": "https://github.com/WNLUO/dsh-mobile-plugin#readme",
       "dist-tags": {
-        "latest": "0.5.178"
+        "latest": "0.5.180"
       },
       "metadata": {
         "keywords": [
@@ -2244,16 +2244,6 @@
       "name": "dsh-connect-workbuddy",
       "versions": [
         {
-          "version": "5.29.1",
-          "publishTimestamp": 1795200620,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.1.7-rc.1 <0.3.0-0"
-          }
-        },
-        {
           "version": "5.30.0",
           "publishTimestamp": 1795201717,
           "source": {
@@ -2642,6 +2632,16 @@
           "engines": {
             "dsh": ">=0.1.7-rc.1 <0.3.0-0"
           }
+        },
+        {
+          "version": "5.38.14",
+          "publishTimestamp": 1796910237,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.1 <0.3.0-0"
+          }
         }
       ],
       "description": "把本机登录的 WorkBuddy 模型（国内版与国际版）接入 DeepSeek Harness：每次刷新按上游目录自动读取每个模型的积分倍率，支持逐模型图片输入开关、多账号切换与账号池自动换号，并提供每日签到、卡片与输入框里的胶囊积分读数等只读积分概览。",
@@ -2651,7 +2651,7 @@
       },
       "homepage": "https://github.com/dingminhua/dsh-connect-workbuddy#readme",
       "dist-tags": {
-        "latest": "5.38.13"
+        "latest": "5.38.14"
       },
       "metadata": {
         "keywords": [
@@ -3105,16 +3105,6 @@
       "name": "dsh-free-search",
       "versions": [
         {
-          "version": "0.9.68",
-          "publishTimestamp": 1795003757,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
-          }
-        },
-        {
           "version": "0.9.69",
           "publishTimestamp": 1795004509,
           "source": {
@@ -3503,6 +3493,16 @@
           "engines": {
             "dsh": ">=0.2.1-rc.2 <0.4.0-0"
           }
+        },
+        {
+          "version": "1.0.7",
+          "publishTimestamp": 1796916572,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
         }
       ],
       "description": "Free web search for DeepSeek Harness: 44 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/",
@@ -3511,7 +3511,7 @@
       },
       "homepage": "https://github.com/DDDMUC/dsh-free-search#readme",
       "dist-tags": {
-        "latest": "1.0.6"
+        "latest": "1.0.7"
       },
       "metadata": {
         "keywords": [
@@ -5980,224 +5980,8 @@
       }
     },
     {
-      "name": "dsh-windows-mcp",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1791686030,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.0",
-          "publishTimestamp": 1792837358,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.1",
-          "publishTimestamp": 1793285124,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.2",
-          "publishTimestamp": 1793509764,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.3",
-          "publishTimestamp": 1793721294,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.4",
-          "publishTimestamp": 1794114804,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.5",
-          "publishTimestamp": 1794309137,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.6",
-          "publishTimestamp": 1794386854,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.7",
-          "publishTimestamp": 1794394033,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.8",
-          "publishTimestamp": 1794398959,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.9",
-          "publishTimestamp": 1794487660,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.10",
-          "publishTimestamp": 1794534268,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.11",
-          "publishTimestamp": 1794742070,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.12",
-          "publishTimestamp": 1795437345,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.13",
-          "publishTimestamp": 1795696537,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.14",
-          "publishTimestamp": 1795930053,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.15",
-          "publishTimestamp": 1796042631,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.16",
-          "publishTimestamp": 1796398209,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.17",
-          "publishTimestamp": 1796445055,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.18",
-          "publishTimestamp": 1796447636,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.19",
-          "publishTimestamp": 1796469843,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "0.2.20",
-          "publishTimestamp": 1796647737,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "description": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
-      "author": "dsh-windows-mcp contributors",
-      "repository": {
-        "url": "https://github.com/helloHub1212/dsh-windows-mcp"
-      },
-      "homepage": "https://github.com/helloHub1212/dsh-windows-mcp#readme",
-      "dist-tags": {
-        "latest": "0.2.20"
-      },
-      "metadata": {
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "deepseek-harness",
-          "mcp",
-          "model-context-protocol",
-          "windows",
-          "windows-mcp",
-          "automation",
-          "computer-use",
-          "ui-automation",
-          "screenshot"
-        ],
-        "sortKeys": {
-          "downloads": 17966
-        }
-      }
-    },
-    {
       "name": "dsh-session-superagent",
       "versions": [
-        {
-          "version": "2.0.79",
-          "publishTimestamp": 1796363986,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.80",
-          "publishTimestamp": 1796365643,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
-        {
-          "version": "2.0.81",
-          "publishTimestamp": 1796371610,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        },
         {
           "version": "2.0.82",
           "publishTimestamp": 1796374366,
@@ -6567,6 +6351,36 @@
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           }
+        },
+        {
+          "version": "2.0.120",
+          "publishTimestamp": 1796924264,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.121",
+          "publishTimestamp": 1796928076,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.122",
+          "publishTimestamp": 1796932340,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
         }
       ],
       "description": "Session-level superagent for DeepSeek Harness: watch a GitHub repository and wake a session when something needs doing. Credentials never reach the model.",
@@ -6576,7 +6390,7 @@
       },
       "homepage": "https://github.com/MYCF711/dsh-session-superagent#readme",
       "dist-tags": {
-        "latest": "2.0.119"
+        "latest": "2.0.122"
       },
       "metadata": {
         "keywords": [
@@ -7018,6 +6832,192 @@
         ],
         "sortKeys": {
           "downloads": 17387
+        }
+      }
+    },
+    {
+      "name": "dsh-windows-mcp",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1791686030,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1792837358,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1793285124,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1793509764,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1793721294,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1794114804,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.5",
+          "publishTimestamp": 1794309137,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.6",
+          "publishTimestamp": 1794386854,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.7",
+          "publishTimestamp": 1794394033,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.8",
+          "publishTimestamp": 1794398959,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.9",
+          "publishTimestamp": 1794487660,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.10",
+          "publishTimestamp": 1794534268,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.11",
+          "publishTimestamp": 1794742070,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.12",
+          "publishTimestamp": 1795437345,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.13",
+          "publishTimestamp": 1795696537,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.14",
+          "publishTimestamp": 1795930053,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1796042631,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.16",
+          "publishTimestamp": 1796398209,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.17",
+          "publishTimestamp": 1796445055,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.18",
+          "publishTimestamp": 1796447636,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.19",
+          "publishTimestamp": 1796469843,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.20",
+          "publishTimestamp": 1796647737,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "description": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
+      "author": "dsh-windows-mcp contributors",
+      "repository": {
+        "url": "https://github.com/helloHub1212/dsh-windows-mcp"
+      },
+      "homepage": "https://github.com/helloHub1212/dsh-windows-mcp#readme",
+      "dist-tags": {
+        "latest": "0.2.20"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "mcp",
+          "model-context-protocol",
+          "windows",
+          "windows-mcp",
+          "automation",
+          "computer-use",
+          "ui-automation",
+          "screenshot"
+        ],
+        "sortKeys": {
+          "downloads": 17149
         }
       }
     },
@@ -7865,7 +7865,7 @@
           "llm"
         ],
         "sortKeys": {
-          "downloads": 14987
+          "downloads": 14825
         }
       }
     },
@@ -8258,16 +8258,6 @@
       "name": "dsh-ppt",
       "versions": [
         {
-          "version": "0.21.0",
-          "publishTimestamp": 1794944446,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.3"
-          }
-        },
-        {
           "version": "0.21.1",
           "publishTimestamp": 1794946476,
           "source": {
@@ -8656,6 +8646,16 @@
           "engines": {
             "dsh": ">=0.2.2-rc.3"
           }
+        },
+        {
+          "version": "1.2.2",
+          "publishTimestamp": 1796923700,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
         }
       ],
       "description": "DeepSeek Harness 大师级演示文稿引擎与 16:9 胶片灯箱工作台：支持 1:1 套用公司固定模板（保留 PowerPoint 母版视图可编辑原生 slideMaster + 自动安全区与深浅对比度适配）、41 种双端原生可编辑图谱、三模权威深研与 SLOP-01..15 自修、企业品牌宪章锁、24 主题 / 20 范本、整卡联动动效与逆向 Office/QA/双语包导出，一键交付离线 HTML + PPTX。",
@@ -8665,7 +8665,7 @@
       },
       "homepage": "https://github.com/STARDUSTLC666/dsh-ppt#readme",
       "dist-tags": {
-        "latest": "1.2.1"
+        "latest": "1.2.2"
       },
       "metadata": {
         "keywords": [
@@ -9113,247 +9113,6 @@
       }
     },
     {
-      "name": "@liustack/modsearch",
-      "versions": [
-        {
-          "version": "5.3.0",
-          "publishTimestamp": 1786657823,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.4.0",
-          "publishTimestamp": 1786695786,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.4.1",
-          "publishTimestamp": 1786699556,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.4.2",
-          "publishTimestamp": 1786771110,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.4.3",
-          "publishTimestamp": 1786946717,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.5.0",
-          "publishTimestamp": 1787156704,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.6.0",
-          "publishTimestamp": 1787161326,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.7.0",
-          "publishTimestamp": 1787241398,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.7.1",
-          "publishTimestamp": 1787247144,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.8.0",
-          "publishTimestamp": 1787253022,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.9.0",
-          "publishTimestamp": 1787373291,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.9.1",
-          "publishTimestamp": 1787586360,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.0",
-          "publishTimestamp": 1787852448,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.1",
-          "publishTimestamp": 1788460521,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.2",
-          "publishTimestamp": 1788817552,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.3",
-          "publishTimestamp": 1789470518,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.4",
-          "publishTimestamp": 1790104608,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.5",
-          "publishTimestamp": 1790233718,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.6",
-          "publishTimestamp": 1791102684,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.7",
-          "publishTimestamp": 1792090019,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.8",
-          "publishTimestamp": 1792311212,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.9",
-          "publishTimestamp": 1792311858,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.10",
-          "publishTimestamp": 1792340701,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.11",
-          "publishTimestamp": 1793185540,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.12",
-          "publishTimestamp": 1794066104,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.13",
-          "publishTimestamp": 1794751358,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.14",
-          "publishTimestamp": 1794752816,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.15",
-          "publishTimestamp": 1795547067,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.16",
-          "publishTimestamp": 1795552600,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "5.10.17",
-          "publishTimestamp": 1795632626,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "description": "The strongest free web search plugin for coding agents. Plug-in web search, X search, and page fetch for models without native web access. Free out of the box: no signup, no API key (Firecrawl keyless, 1,000 free credits/month)",
-      "author": "Leon Liu",
-      "repository": {
-        "url": "https://github.com/liustack/modsearch"
-      },
-      "homepage": "https://github.com/liustack/modsearch#readme",
-      "dist-tags": {
-        "latest": "5.10.17"
-      },
-      "metadata": {
-        "keywords": [
-          "search",
-          "web-fetch",
-          "cli",
-          "llm",
-          "agent",
-          "agent-skill",
-          "antigravity",
-          "modsearch",
-          "dsh-plugin",
-          "deepseek-harness"
-        ],
-        "sortKeys": {
-          "downloads": 9289
-        }
-      }
-    },
-    {
       "name": "dsh-claude-style",
       "versions": [
         {
@@ -9783,6 +9542,247 @@
         ],
         "sortKeys": {
           "downloads": 9193
+        }
+      }
+    },
+    {
+      "name": "@liustack/modsearch",
+      "versions": [
+        {
+          "version": "5.3.0",
+          "publishTimestamp": 1786657823,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.4.0",
+          "publishTimestamp": 1786695786,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.4.1",
+          "publishTimestamp": 1786699556,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.4.2",
+          "publishTimestamp": 1786771110,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.4.3",
+          "publishTimestamp": 1786946717,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.5.0",
+          "publishTimestamp": 1787156704,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.6.0",
+          "publishTimestamp": 1787161326,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.7.0",
+          "publishTimestamp": 1787241398,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.7.1",
+          "publishTimestamp": 1787247144,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.8.0",
+          "publishTimestamp": 1787253022,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.9.0",
+          "publishTimestamp": 1787373291,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.9.1",
+          "publishTimestamp": 1787586360,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.0",
+          "publishTimestamp": 1787852448,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.1",
+          "publishTimestamp": 1788460521,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.2",
+          "publishTimestamp": 1788817552,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.3",
+          "publishTimestamp": 1789470518,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.4",
+          "publishTimestamp": 1790104608,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.5",
+          "publishTimestamp": 1790233718,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.6",
+          "publishTimestamp": 1791102684,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.7",
+          "publishTimestamp": 1792090019,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.8",
+          "publishTimestamp": 1792311212,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.9",
+          "publishTimestamp": 1792311858,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.10",
+          "publishTimestamp": 1792340701,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.11",
+          "publishTimestamp": 1793185540,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.12",
+          "publishTimestamp": 1794066104,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.13",
+          "publishTimestamp": 1794751358,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.14",
+          "publishTimestamp": 1794752816,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.15",
+          "publishTimestamp": 1795547067,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.16",
+          "publishTimestamp": 1795552600,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "5.10.17",
+          "publishTimestamp": 1795632626,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "description": "The strongest free web search plugin for coding agents. Plug-in web search, X search, and page fetch for models without native web access. Free out of the box: no signup, no API key (Firecrawl keyless, 1,000 free credits/month)",
+      "author": "Leon Liu",
+      "repository": {
+        "url": "https://github.com/liustack/modsearch"
+      },
+      "homepage": "https://github.com/liustack/modsearch#readme",
+      "dist-tags": {
+        "latest": "5.10.17"
+      },
+      "metadata": {
+        "keywords": [
+          "search",
+          "web-fetch",
+          "cli",
+          "llm",
+          "agent",
+          "agent-skill",
+          "antigravity",
+          "modsearch",
+          "dsh-plugin",
+          "deepseek-harness"
+        ],
+        "sortKeys": {
+          "downloads": 8865
         }
       }
     },
@@ -11819,6 +11819,16 @@
           "engines": {
             "dsh": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.3.0-0"
           }
+        },
+        {
+          "version": "0.3.5-alpha.0",
+          "publishTimestamp": 1796958181,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.3.0-0"
+          }
         }
       ],
       "description": "GenUI for DeepSeek Harness: interactive charts, forms, calculators, dashboards, and mini apps rendered inline in assistant replies, with actions that flow back to the model.",
@@ -11827,8 +11837,8 @@
       },
       "homepage": "https://lhuans.github.io/dsh-genui/",
       "dist-tags": {
-        "latest": "0.3.4",
-        "alpha": "0.3.4-alpha.1"
+        "alpha": "0.3.5-alpha.0",
+        "latest": "0.3.4"
       },
       "metadata": {
         "keywords": [
