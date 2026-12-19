@@ -5621,16 +5621,6 @@
       "name": "@michengai/dsh-skills-manager",
       "versions": [
         {
-          "version": "1.2.29",
-          "publishTimestamp": 1793728380,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
-          }
-        },
-        {
           "version": "1.2.30",
           "publishTimestamp": 1793837307,
           "source": {
@@ -6019,6 +6009,16 @@
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.4.0-0"
           }
+        },
+        {
+          "version": "1.5.19",
+          "publishTimestamp": 1797642761,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
         }
       ],
       "description": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
@@ -6028,7 +6028,7 @@
       },
       "homepage": "https://github.com/MichengAI/dsh-skills-manager#readme",
       "dist-tags": {
-        "latest": "1.5.18"
+        "latest": "1.5.19"
       },
       "metadata": {
         "keywords": [
@@ -10442,13 +10442,6 @@
       "name": "dsh-plugin",
       "versions": [
         {
-          "version": "1.6.7",
-          "publishTimestamp": 1791884705,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
           "version": "1.6.8",
           "publishTimestamp": 1791973924,
           "source": {
@@ -10720,6 +10713,13 @@
           "source": {
             "type": "npm"
           }
+        },
+        {
+          "version": "2.5.2",
+          "publishTimestamp": 1797647704,
+          "source": {
+            "type": "npm"
+          }
         }
       ],
       "description": "A community plugin marketplace for DeepSeek Harness, built to the official plugin spec — browse, search and install 6000+ hand-verified npm plugins out of 23000+ indexed, without leaving the app. · DeepSeek Harness 社区插件市场（遵循官方开发规范）：收录 23000+ 社区插件，其中 6000+",
@@ -10729,7 +10729,7 @@
       },
       "homepage": "https://dsh-plugin.org",
       "dist-tags": {
-        "latest": "2.5.1"
+        "latest": "2.5.2"
       },
       "metadata": {
         "keywords": [
