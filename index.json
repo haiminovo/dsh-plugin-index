@@ -14275,205 +14275,6 @@
       }
     },
     {
-      "name": "dsh-plugin-dev-kb",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "publishTimestamp": 1786970923,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.0.1",
-          "publishTimestamp": 1787142879,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.0.2",
-          "publishTimestamp": 1787206451,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.0.3",
-          "publishTimestamp": 1787228745,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.0.4",
-          "publishTimestamp": 1787319561,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.0.5",
-          "publishTimestamp": 1787322995,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.0.6",
-          "publishTimestamp": 1787323867,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.0.7",
-          "publishTimestamp": 1787635680,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.0.8",
-          "publishTimestamp": 1787973696,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.0.9",
-          "publishTimestamp": 1788084215,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.1.0",
-          "publishTimestamp": 1788603320,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.3.0",
-          "publishTimestamp": 1789024666,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.4.0",
-          "publishTimestamp": 1791523832,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.5.1",
-          "publishTimestamp": 1792548843,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.5.2",
-          "publishTimestamp": 1792549715,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.6.0",
-          "publishTimestamp": 1793348391,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.8.0",
-          "publishTimestamp": 1794372681,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.8.1",
-          "publishTimestamp": 1794630914,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.8.4",
-          "publishTimestamp": 1795056066,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.8.5",
-          "publishTimestamp": 1795417948,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.8.6",
-          "publishTimestamp": 1795606750,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.8.7",
-          "publishTimestamp": 1797148111,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.9.0",
-          "publishTimestamp": 1797153565,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "description": "dsh 插件辅助：① dsh-plugin-dev-kb 技能 = DeepSeek Harness 官方文档站完整 Markdown 镜像（中英双语 200 页）+ 840 篇仓库补充开发参考 + 主题导航与 1043 文件全量搜索索引；② dsh-plugin-starter 技能 = 合规 dsh 插件脚手架清单（兼容闸门 / peer 声明 / 收录门槛）；③ dsh-upgrade-assistant 技能 = 升级 dsh 时的迁移检查清单助手；④ dsh-dev-sandbox 技能 = 自",
-      "repository": {
-        "url": "https://github.com/Pasumao/dsh-plugin-dev-kb"
-      },
-      "homepage": "https://github.com/Pasumao/dsh-plugin-dev-kb",
-      "dist-tags": {
-        "latest": "1.9.0"
-      },
-      "metadata": {
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "deepseek",
-          "deepseek-harness",
-          "harness",
-          "cordis",
-          "plugin",
-          "knowledge",
-          "knowledge-base",
-          "documentation",
-          "official-docs",
-          "documentation-mirror",
-          "kb",
-          "plugin-development",
-          "agent-skills",
-          "skills",
-          "retrieval",
-          "rag"
-        ],
-        "sortKeys": {
-          "downloads": 941
-        }
-      }
-    },
-    {
       "name": "@kenz1117/dsh-ui-usage-billing",
       "versions": [
         {
@@ -17614,6 +17415,205 @@
           "dsh-plugin",
           "free-model",
           "llm-provider"
+        ],
+        "sortKeys": {
+          "downloads": 0
+        }
+      }
+    },
+    {
+      "name": "dsh-plugin-dev-kb",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1786970923,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1787142879,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1787206451,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.0.3",
+          "publishTimestamp": 1787228745,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.0.4",
+          "publishTimestamp": 1787319561,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.0.5",
+          "publishTimestamp": 1787322995,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.0.6",
+          "publishTimestamp": 1787323867,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.0.7",
+          "publishTimestamp": 1787635680,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.0.8",
+          "publishTimestamp": 1787973696,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.0.9",
+          "publishTimestamp": 1788084215,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1788603320,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.3.0",
+          "publishTimestamp": 1789024666,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.4.0",
+          "publishTimestamp": 1791523832,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.5.1",
+          "publishTimestamp": 1792548843,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.5.2",
+          "publishTimestamp": 1792549715,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.6.0",
+          "publishTimestamp": 1793348391,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.8.0",
+          "publishTimestamp": 1794372681,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.8.1",
+          "publishTimestamp": 1794630914,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.8.4",
+          "publishTimestamp": 1795056066,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.8.5",
+          "publishTimestamp": 1795417948,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.8.6",
+          "publishTimestamp": 1795606750,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.8.7",
+          "publishTimestamp": 1797148111,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.9.0",
+          "publishTimestamp": 1797153565,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "description": "dsh 插件辅助：① dsh-plugin-dev-kb 技能 = DeepSeek Harness 官方文档站完整 Markdown 镜像（中英双语 200 页）+ 840 篇仓库补充开发参考 + 主题导航与 1043 文件全量搜索索引；② dsh-plugin-starter 技能 = 合规 dsh 插件脚手架清单（兼容闸门 / peer 声明 / 收录门槛）；③ dsh-upgrade-assistant 技能 = 升级 dsh 时的迁移检查清单助手；④ dsh-dev-sandbox 技能 = 自",
+      "repository": {
+        "url": "https://github.com/Pasumao/dsh-plugin-dev-kb"
+      },
+      "homepage": "https://github.com/Pasumao/dsh-plugin-dev-kb",
+      "dist-tags": {
+        "latest": "1.9.0"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek",
+          "deepseek-harness",
+          "harness",
+          "cordis",
+          "plugin",
+          "knowledge",
+          "knowledge-base",
+          "documentation",
+          "official-docs",
+          "documentation-mirror",
+          "kb",
+          "plugin-development",
+          "agent-skills",
+          "skills",
+          "retrieval",
+          "rag"
         ],
         "sortKeys": {
           "downloads": 0
