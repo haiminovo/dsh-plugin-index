@@ -2572,16 +2572,6 @@
       "name": "dsh-connect-workbuddy",
       "versions": [
         {
-          "version": "5.32.3",
-          "publishTimestamp": 1795767250,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.1.7-rc.1 <0.3.0-0"
-          }
-        },
-        {
           "version": "5.33.0",
           "publishTimestamp": 1795771467,
           "source": {
@@ -2970,6 +2960,16 @@
           "engines": {
             "dsh": ">=0.1.7-rc.1 <0.4.0-0"
           }
+        },
+        {
+          "version": "5.43.1",
+          "publishTimestamp": 1797952036,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-rc.1 <0.4.0-0"
+          }
         }
       ],
       "description": "把本机登录的 WorkBuddy 模型（国内版与国际版）接入 DeepSeek Harness：每次刷新按上游目录自动读取每个模型的积分倍率，支持逐模型图片输入开关、多账号切换与账号池自动换号，并提供每日签到、卡片与输入框里的胶囊积分读数等只读积分概览。",
@@ -2979,7 +2979,7 @@
       },
       "homepage": "https://github.com/dingminhua/dsh-connect-workbuddy#readme",
       "dist-tags": {
-        "latest": "5.43.0"
+        "latest": "5.43.1"
       },
       "metadata": {
         "keywords": [
@@ -2998,26 +2998,6 @@
     {
       "name": "dsh-free-search",
       "versions": [
-        {
-          "version": "0.9.90",
-          "publishTimestamp": 1795814415,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
-          }
-        },
-        {
-          "version": "0.9.91",
-          "publishTimestamp": 1795848127,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
-          }
-        },
         {
           "version": "0.9.92",
           "publishTimestamp": 1795873282,
@@ -3397,6 +3377,26 @@
           "engines": {
             "dsh": ">=0.2.1-rc.2 <0.4.0-0"
           }
+        },
+        {
+          "version": "1.4.3",
+          "publishTimestamp": 1797947604,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "1.4.4",
+          "publishTimestamp": 1797971178,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
         }
       ],
       "description": "Free web search for DeepSeek Harness: 36 built-in engines (18 keyless + 18 keyed) plus 10 optional extension engines (brave, outcrawl, tinyfish, jina, baidu, kimi, aliyun, openai, gemini, claude), with auto routing, fallback, toolbox mode, web settings UI",
@@ -3405,7 +3405,7 @@
       },
       "homepage": "https://github.com/DDDMUC/dsh-free-search#readme",
       "dist-tags": {
-        "latest": "1.4.2"
+        "latest": "1.4.4"
       },
       "metadata": {
         "keywords": [
@@ -3457,16 +3457,6 @@
     {
       "name": "dsh-mnemon",
       "versions": [
-        {
-          "version": "0.5.33",
-          "publishTimestamp": 1792439629,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
-          }
-        },
         {
           "version": "0.5.34",
           "publishTimestamp": 1792545249,
@@ -3856,6 +3846,16 @@
           "engines": {
             "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
           }
+        },
+        {
+          "version": "0.5.73",
+          "publishTimestamp": 1797965224,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+          }
         }
       ],
       "description": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
@@ -3864,7 +3864,7 @@
       },
       "homepage": "https://github.com/omdsh-dev/dsh-mnemon#readme",
       "dist-tags": {
-        "latest": "0.5.72"
+        "latest": "0.5.73"
       },
       "metadata": {
         "keywords": [
@@ -5464,16 +5464,6 @@
       "name": "dsh-image-gen",
       "versions": [
         {
-          "version": "0.3.1",
-          "publishTimestamp": 1788368985,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.1.1-rc.2 <0.2.0"
-          }
-        },
-        {
           "version": "0.4.0",
           "publishTimestamp": 1788428445,
           "source": {
@@ -5748,6 +5738,13 @@
           "source": {
             "type": "npm"
           }
+        },
+        {
+          "version": "0.14.1",
+          "publishTimestamp": 1797958111,
+          "source": {
+            "type": "npm"
+          }
         }
       ],
       "description": "Bring ChatGPT-like image generation to DeepSeek Harness — Gemini, OpenAI, Seedream, DashScope, local ComfyUI & more.",
@@ -5757,7 +5754,7 @@
       },
       "homepage": "https://github.com/shanliuling/dsh-image-gen#readme",
       "dist-tags": {
-        "latest": "0.14.0"
+        "latest": "0.14.1"
       },
       "metadata": {
         "keywords": [
@@ -16503,6 +16500,16 @@
           "engines": {
             "dsh": ">=0.1.0-0"
           }
+        },
+        {
+          "version": "0.7.2",
+          "publishTimestamp": 1797946401,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-0"
+          }
         }
       ],
       "description": "Windows desktop & browser Computer Use MCP server for DeepSeek Harness (DSH) and 22+ Windows AI clients (Antigravity, Cursor, OpenClaw, WorkBuddy, TRAE, etc.): UIA tree, screenshots, OCR, browser extension 0.2.0, local Web settings, and opt-in wcu-install",
@@ -16512,7 +16519,7 @@
       },
       "homepage": "https://github.com/Yu-tao-Li/dsh-computer-use-win#readme",
       "dist-tags": {
-        "latest": "0.7.1"
+        "latest": "0.7.2"
       },
       "metadata": {
         "keywords": [
@@ -16962,16 +16969,6 @@
       "name": "dsh-notify-me",
       "versions": [
         {
-          "version": "1.15.0",
-          "publishTimestamp": 1793196059,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": "^0.1.0-rc.6 || ^0.1.1-rc.2 || ^0.1.2-rc.1 || ^0.1.5-rc.1 || >=0.1.6-alpha.2 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
-          }
-        },
-        {
           "version": "1.16.0",
           "publishTimestamp": 1793196303,
           "source": {
@@ -17360,6 +17357,16 @@
           "engines": {
             "dsh": "^0.1.0-rc.6 || ^0.1.1-rc.2 || ^0.1.2-rc.1 || ^0.1.5-rc.1 || >=0.1.6-alpha.2 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
           }
+        },
+        {
+          "version": "1.28.16",
+          "publishTimestamp": 1797949202,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.6 || ^0.1.1-rc.2 || ^0.1.2-rc.1 || ^0.1.5-rc.1 || >=0.1.6-alpha.2 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
+          }
         }
       ],
       "description": "离开 DSH 页面也能收到提醒：需要你操作 / 后台回复完成时发系统通知、标题标记与提示音，支持审批快捷裁决与外部推送，Web 版与桌面版均可用。",
@@ -17369,7 +17376,7 @@
       },
       "homepage": "https://github.com/chromoany/dsh-notify-me#readme",
       "dist-tags": {
-        "latest": "1.28.15"
+        "latest": "1.28.16"
       },
       "metadata": {
         "keywords": [
