@@ -885,13 +885,6 @@
       "name": "dsh-remote",
       "versions": [
         {
-          "version": "0.8.80",
-          "publishTimestamp": 1794150557,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
           "version": "0.8.81",
           "publishTimestamp": 1794235233,
           "source": {
@@ -1184,6 +1177,16 @@
           "engines": {
             "dsh": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4"
           }
+        },
+        {
+          "version": "2.1.0",
+          "publishTimestamp": 1797901260,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4"
+          }
         }
       ],
       "description": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.",
@@ -1193,7 +1196,7 @@
       },
       "homepage": "https://flymysql.github.io/dsh-remote/",
       "dist-tags": {
-        "latest": "2.0.1"
+        "latest": "2.1.0"
       },
       "metadata": {
         "keywords": [
@@ -5003,16 +5006,6 @@
       "name": "@michengai/dsh-skills-manager",
       "versions": [
         {
-          "version": "1.2.30",
-          "publishTimestamp": 1793837307,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
-          }
-        },
-        {
           "version": "1.2.31",
           "publishTimestamp": 1793863637,
           "source": {
@@ -5401,6 +5394,16 @@
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.4.0-0"
           }
+        },
+        {
+          "version": "1.5.20",
+          "publishTimestamp": 1797906864,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
         }
       ],
       "description": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
@@ -5410,7 +5413,7 @@
       },
       "homepage": "https://github.com/MichengAI/dsh-skills-manager#readme",
       "dist-tags": {
-        "latest": "1.5.19"
+        "latest": "1.5.20"
       },
       "metadata": {
         "keywords": [
@@ -16515,16 +16518,6 @@
       "name": "dsh-context",
       "versions": [
         {
-          "version": "0.78.1",
-          "publishTimestamp": 1793266408,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
-          }
-        },
-        {
           "version": "0.78.2",
           "publishTimestamp": 1793324039,
           "source": {
@@ -16913,6 +16906,16 @@
           "engines": {
             "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2"
           }
+        },
+        {
+          "version": "0.99.0",
+          "publishTimestamp": 1797903932,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2"
+          }
         }
       ],
       "description": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves.",
@@ -16922,7 +16925,7 @@
       },
       "homepage": "https://github.com/bowenliang123/dsh-context",
       "dist-tags": {
-        "latest": "0.98.0"
+        "latest": "0.99.0"
       },
       "metadata": {
         "keywords": [
