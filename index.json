@@ -24,16 +24,6 @@
       "name": "dsh-mobile-plugin",
       "versions": [
         {
-          "version": "0.5.169",
-          "publishTimestamp": 1796681766,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-0"
-          }
-        },
-        {
           "version": "0.5.170",
           "publishTimestamp": 1796710689,
           "source": {
@@ -422,6 +412,16 @@
           "engines": {
             "dsh": ">=0.2.0-0 || ^0.3.0-0 || ^0.4.0-alpha.1 || ^0.4.0"
           }
+        },
+        {
+          "version": "0.5.222",
+          "publishTimestamp": 1798159099,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 || ^0.3.0-0 || ^0.4.0-alpha.1 || ^0.4.0-0"
+          }
         }
       ],
       "description": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x / 0.3.x / 0.4.x, peers resolved by the host)",
@@ -430,7 +430,7 @@
       },
       "homepage": "https://github.com/WNLUO/dsh-mobile-plugin#readme",
       "dist-tags": {
-        "latest": "0.5.221"
+        "latest": "0.5.222"
       },
       "metadata": {
         "keywords": [
@@ -13564,6 +13564,16 @@
           "engines": {
             "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-rc.1 <0.3.1-0"
           }
+        },
+        {
+          "version": "1.5.3",
+          "publishTimestamp": 1798167120,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-rc.1 <0.3.1-0 || 0.4.0-alpha.1"
+          }
         }
       ],
       "description": "DSH 原生抖音工具与独立 DeepSeek 本地助手",
@@ -13573,7 +13583,7 @@
       },
       "homepage": "https://github.com/LockyBee/dsh-douyin-agent#readme",
       "dist-tags": {
-        "latest": "1.5.2"
+        "latest": "1.5.3"
       },
       "metadata": {
         "keywords": [
@@ -16581,16 +16591,6 @@
       "name": "dsh-context",
       "versions": [
         {
-          "version": "0.79.0",
-          "publishTimestamp": 1793515328,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
-          }
-        },
-        {
           "version": "0.80.0",
           "publishTimestamp": 1793638846,
           "source": {
@@ -16979,6 +16979,16 @@
           "engines": {
             "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2"
           }
+        },
+        {
+          "version": "0.100.0",
+          "publishTimestamp": 1798161112,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.5"
+          }
         }
       ],
       "description": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves.",
@@ -16988,7 +16998,7 @@
       },
       "homepage": "https://github.com/bowenliang123/dsh-context",
       "dist-tags": {
-        "latest": "0.99.1"
+        "latest": "0.100.0"
       },
       "metadata": {
         "keywords": [
