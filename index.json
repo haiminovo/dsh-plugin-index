@@ -2752,16 +2752,6 @@
       "name": "dsh-cost-meter",
       "versions": [
         {
-          "version": "1.9.94",
-          "publishTimestamp": 1795700042,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
-          }
-        },
-        {
           "version": "1.9.95",
           "publishTimestamp": 1795845131,
           "source": {
@@ -3150,6 +3140,16 @@
           "engines": {
             "dsh": "*"
           }
+        },
+        {
+          "version": "1.9.134",
+          "publishTimestamp": 1798420365,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "*"
+          }
         }
       ],
       "description": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 1,000 多条渠道与模型价格记录，支持自动匹配)、主流 Coding Plan 订阅额度查询与显示(含 TokenPlus、OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 官网用量查询和本地 Credits 估算与火",
@@ -3158,7 +3158,7 @@
       },
       "homepage": "https://github.com/Han-1413141/dsh-cost-meter#readme",
       "dist-tags": {
-        "latest": "1.9.133"
+        "latest": "1.9.134"
       },
       "metadata": {
         "keywords": [
@@ -14825,16 +14825,6 @@
       "name": "@kenz1117/dsh-ui-usage-billing",
       "versions": [
         {
-          "version": "1.8.3-alpha.7",
-          "publishTimestamp": 1794658466,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.1.2-alpha.1"
-          }
-        },
-        {
           "version": "1.8.3-alpha.8",
           "publishTimestamp": 1794721731,
           "source": {
@@ -15223,6 +15213,16 @@
           "engines": {
             "dsh": ">=0.1.2-alpha.1"
           }
+        },
+        {
+          "version": "1.8.17-alpha.2",
+          "publishTimestamp": 1798428232,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-alpha.1"
+          }
         }
       ],
       "description": "Usage billing dashboard for DeepSeek Harness: sidebar cost metrics plus a full dashboard modal, priced from a current multi-provider catalog with real usage aggregated from session logs.",
@@ -15231,8 +15231,8 @@
       },
       "homepage": "https://github.com/kenz1117/dsh-ui-usage-billing#readme",
       "dist-tags": {
-        "alpha": "1.8.17-alpha.1",
-        "latest": "1.8.17"
+        "latest": "1.8.17",
+        "alpha": "1.8.17-alpha.2"
       },
       "metadata": {
         "keywords": [
